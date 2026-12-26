@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Red+Hat+Display:wght@300..900&display=swap');
+
+:root {
+    --header-height: 3.5rem;
+
+    --primary-color: hsl(79, 72%, 55%);
+    --primary-color-light: hsl(79, 97%, 77%);
+    --primary-color-alt: hsl(79, 67%, 52%);
+    --primary-color-dark: hsl(79, 63%, 50%);
+    --secondary-color: hsl(79, 6%, 64%);
+    --title-color: hsl(180, 4%, 98%);
+    --title-color-black: hsl(180, 4%, 12%);
+    --text-color: hsl(180, 4%, 72%);
+    --text-color-light: hsl(180, 4%, 65%);
+    --body-color: hsl(180, 12%, 8%);
+
+    --ff-red-hat-display: 'Red Hat Display', sans-serif;
+    --ff-kaushan-script: 'Kaushan Script', cursive;
+
+    --fs-5xl: 2rem;
+    --fs-4xl: 1.5rem;
+    --fs-3xl: 1.25rem;
+    --fs-2xl: 1.5rem;
+    --fs-xl: 1.25rem;
+    --fs-lg: 1rem;
+    --fs-md: 0.938rem;
+    --fs-sm: 0.813rem;
+    --fs-xs: 0.75rem;
+
+    --space-1: 0.5rem;
+    --space-2: 1rem;
+    --space-3: 1.5rem;
+    --space-4: 2rem;
+    --space-5: 2.5rem;
+
+    --fw-regular: 400;
+    --fw-bold: 700;
+    --fw-black: 900;
+
+    --zi-overlay-middle: 10;
+    --zi-overlay-top: 100;
+}
+
+/* breakpoint: desktop */
+@media screen and (min-width: 1024px) {
+    :root {
+        --fs-5xl: 6rem;
+        --fs-4xl: 3.5rem;
+        --fs-3xl: 2.75rem;
+        --fs-2xl: 2.25rem;
+        --fs-xl: 1.5rem;
+        --fs-lg: 1.25rem;
+        --fs-md: 1rem;
+        --fs-sm: 0.875rem;
+        --fs-xs: 0.813rem;
+    }
+}
+
+/* base */
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+}
+
+body,
+button,
+input {
+    font-family: var(--ff-red-hat-display);
+    font-size: var(--fs-md);
+}
+
+body {
+    background-color: var(--body-color);
+    color: var(--text-color);
+}
+
+h1,
+h2,
+h3 {
+    color: var(--title-color);
+    font-weight: var(--fw-bold);
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* utils */
+
+.container {
+    max-width: 1124px;
+    padding-inline: var(--space-2);
+}
+
+.section {
+    padding: 5rem 1rem;
+}
+
+.section-title {
+    font-size: var(--fs-5xl);
+    letter-spacing: 1.5px;
+}
+
+.section-subtitle {
+    font-size: var(--fs-xl);
+    font-family: var(--ff-kaushan-script);
+    font-weight: 400;
+    letter-spacing: 1.5px;
+    color: var(--first-color);
+    transform: rotate(-2deg);
+}
+
+.section-text {
+    -webkit-text-stroke: 1px var(--text-color);
+    color: transparent;
+}
+
+.grid {
+    display: grid;
+    gap: var(--space-3);
+}
+
+.main {
+    overflow: hidden;
+}
+
+.color-red {
+    color: hsl(0, 80%, 64%);
+}
+
+.color-green {
+    color: var(--first-color);
+}
+
+@media screen and (min-width: 1024px) {
+    .container {
+        margin-inline: auto;
+    }
+
+    .section {
+        margin-block: 7rem 2rem;
+    }
+}

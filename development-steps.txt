@@ -1,0 +1,3 @@
+01. preview and plan
+02. build structure
+03. add assets
