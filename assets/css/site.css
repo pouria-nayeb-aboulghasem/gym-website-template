@@ -88,6 +88,12 @@ h3 {
     font-weight: var(--fw-bold);
 }
 
+button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
 ul {
     list-style: none;
 }
@@ -148,6 +154,23 @@ img {
     color: var(--first-color);
 }
 
+.button {
+    display: inline-flex;
+    padding: var(--space-2) var(--space-4);
+    font-size: var(--fs-lg);
+    font-weight: var(--fw-bold);
+}
+
+.button-white {
+    background-color: var(--title-color);
+    color: var(--body-color);
+    transition: background-color 0.4s;
+}
+
+.button-white:hover {
+    background-color: var(--primary-color);
+}
+
 @media screen and (min-width: 1024px) {
     .container {
         margin-inline: auto;
@@ -156,4 +179,89 @@ img {
     .section {
         margin-block: 7rem 2rem;
     }
+
+    .button {
+        padding: var(--space-1) var(--space-3);
+    }
+}
+
+/* header */
+
+.header {
+    height: var(--header-height);
+}
+
+.nav {
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav__logo {
+    color: var(--title-color);
+    font-size: var(--fs-xl);
+    display: flex;
+    gap: var(--space-1);
+    align-items: center;
+}
+
+.nav__logo i {
+    color: var(--primary-color);
+}
+
+.nav__menu {
+    position: fixed;
+    top: -100%;
+    left: 0;
+    width: 100%;
+    height: auto;
+    padding: var(--space-5) var(--space-3);
+    background-color: var(--body-color);
+    box-shadow: 4px 0 16px hsla(0, 0%, 100%, 0.3);
+    transition: top 0.4s;
+}
+
+.nav__menu.active {
+    top: 0;
+}
+
+.nav__menu {
+    padding-top: 5rem;
+}
+
+.nav__list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    text-align: center;
+}
+
+.nav__link {
+    color: var(--text-color);
+    font-size: var(--fs-xl);
+    transition: color 0.4s;
+}
+
+.nav__link:hover {
+    color: var(--primary-color);
+}
+
+.nav__close {
+    position: absolute;
+    top: var(--space-3);
+    right: var(--space-3);
+    color: var(--title-color);
+    font-size: var(--fs-xl);
+    font-weight: var(--fw-bold);
+    transition: color 0.4s;
+}
+
+.nav__close:hover {
+    color: var(--primary-color);
+}
+
+.nav__open {
+    color: var(--title-color);
+    font-size: var(--fs-xl);
 }
