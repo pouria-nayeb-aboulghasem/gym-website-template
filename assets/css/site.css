@@ -265,3 +265,31 @@ img {
     color: var(--title-color);
     font-size: var(--fs-xl);
 }
+
+@media screen and (min-width: 1024px) {
+    .header {
+        height: calc(var(--header-height) + 2rem);
+    }
+
+    .nav__menu {
+        position: initial;
+        box-shadow: initial;
+        padding: initial;
+        width: initial;
+    }
+
+    .nav__list {
+        flex-direction: row;
+        align-items: center;
+        gap: 4rem;
+    }
+
+    .nav__link {
+        font-size: var(--fs-lg);
+    }
+
+    .nav__close,
+    .nav__open {
+        display: none;
+    }
+}
