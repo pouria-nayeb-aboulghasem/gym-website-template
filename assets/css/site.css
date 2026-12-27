@@ -18,8 +18,8 @@
     --ff-kaushan-script: 'Kaushan Script', cursive;
 
     --fs-5xl: 2rem;
-    --fs-4xl: 1.5rem;
-    --fs-3xl: 1.25rem;
+    --fs-4xl: 1.95rem;
+    --fs-3xl: 1.75rem;
     --fs-2xl: 1.5rem;
     --fs-xl: 1.25rem;
     --fs-lg: 1rem;
@@ -293,4 +293,68 @@ img {
     .nav__open {
         display: none;
     }
+}
+
+/* home */
+
+.home__content {
+    gap: 4rem;
+}
+
+.home__data {
+    text-align: center;
+}
+
+.home__header {
+    margin-bottom: var(--space-1);
+}
+
+.home__subtitle {
+    font-size: var(--fs-2xl);
+}
+
+.home__title {
+    font-size: var(--fs-4xl);
+}
+
+.home__description {
+    margin-bottom: var(--space-5);
+}
+
+.home__images {
+    position: relative;
+}
+
+.home__triangle {
+    height: 325px;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    clip-path: polygon(100% 0, 0 100%, 100% 100%);
+}
+
+.home__img {
+    display: block;
+    width: 350px;
+    margin-inline: auto;
+    position: relative;
+    z-index: var(--zi-overlay-top);
+}
+
+.home__triangle--1 {
+    width: 105px;
+    background-color: var(--primary-color);
+    z-index: 3;
+}
+
+.home__triangle--2 {
+    width: 205px;
+    background-color: var(--primary-color-alt);
+    z-index: 2;
+}
+
+.home__triangle--3 {
+    width: 305px;
+    background-color: var(--primary-color);
+    z-index: 1;
 }
